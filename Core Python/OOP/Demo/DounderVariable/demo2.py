@@ -11,6 +11,7 @@
 #     greet()
 # main()
 
+import demo1
 def demo2():
     print("I am in demo2")
 def main():

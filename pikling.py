@@ -25,4 +25,4 @@ with open("abcde.txt",'r')as f:
     marks=dlist[2]
     e1=Student(id,name,marks)
     e1.setName("Ram")
-    print(e1)
+    # print(e1)

@@ -31,4 +31,4 @@ t2.start()
 t1.join()
 t2.join()
 
-print("Final balance:", Bank.balance)
+# print("Final balance:", Bank.balance)

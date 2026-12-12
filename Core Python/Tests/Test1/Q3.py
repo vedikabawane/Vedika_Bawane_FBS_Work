@@ -3,7 +3,7 @@
 
 D=int(input('Enter distance in km:'))
 
-M=D*1000
-CM=M*100
+# M=D*1000
+# CM=M*100
 
 print(f'Distance in km and convert it into {M} m & {CM} cm.')
